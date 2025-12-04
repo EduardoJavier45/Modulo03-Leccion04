@@ -1,0 +1,90 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #2563a8 0%, #1e4a7f 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  text-align: center;
+}
+
+h1 {
+  color: #ffffff;
+  margin-bottom: 40px;
+  font-size: 2rem;
+}
+
+/* 1. Crear un botón contenedor */
+.btn-contenedor {
+  /* 2. Dale position: relative (será la referencia) */
+  position: relative;
+
+  background-color: #ffffff;
+  color: #2563a8;
+  border: none;
+  padding: 15px 30px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.btn-contenedor:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* 3. Dentro, crea un span con la clase .badge (círculo rojo con un número) */
+/* 4. Dale position: absolute al badge */
+.badge {
+  position: absolute;
+
+  /* 5. Usa top: -5px y right: -5px para ubicarlo en la esquina superior */
+  top: -5px;
+  right: -5px;
+
+  /* 6. Dale un z-index alto para asegurar que flote encima */
+  z-index: 10;
+
+  /* Estilos del badge */
+  background-color: #e74c3c;
+  color: #ffffff;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  font-weight: bold;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  border: 2px solid #ffffff;
+}
+
+/* Animación opcional */
+.badge {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
